@@ -64,3 +64,18 @@ O fluxo do chatbot segue 8 etapas bem definidas desde a ingestão até a entrega
                      │
                      ▼
               8. Resposta Formatada com Fontes ──> [Usuário]
+
+👥 Autores
+Trabalho desenvolvido para a disciplina de Inteligência Artificial e Aprendizado de Máquina da FATEC Carapicuíba (2026).
+
+Augusto Lothar Barros Coutinho
+
+Gustavo Pereira dos Santos
+
+Julio Lima da Silva
+
+Luana Ketlyn Sampaio Nascimento da Fonseca
+
+Rodrigo Marques de Córdova
+
+Orientação: Profª. Magali Andreia Rossi
